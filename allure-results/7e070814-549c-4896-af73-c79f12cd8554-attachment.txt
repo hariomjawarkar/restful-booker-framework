@@ -1,0 +1,6 @@
+[2026-04-16T05:58:13.161Z] 🚀 ✅ Created Booking: 3705
+[2026-04-16T05:58:13.205Z] 🚀 💾 Inserted Hariom_1776319081287 into DB
+[2026-04-16T05:58:13.221Z] 🚀 🔎 DB validation passed
+[2026-04-16T05:58:13.829Z] 🚀 🔄 Updated Booking: 3705 (Status: 200)
+[2026-04-16T05:58:14.580Z] 🚀 🗑️ Deleted Booking: 3705 (Status: 201)
+[2026-04-16T05:58:28.664Z] 🚀 🌐 UI landing page verified

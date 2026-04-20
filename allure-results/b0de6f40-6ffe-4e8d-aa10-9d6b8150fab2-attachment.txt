@@ -1,0 +1,5 @@
+[2026-04-10T07:05:46.650Z] 🚀 Booking created successfully via API. ID: 2399
+[2026-04-10T07:05:46.663Z] 🚀 Booking for Hariom_1775804745248 inserted into database.
+[2026-04-10T07:05:46.672Z] 🚀 Database validation passed: 1 record found for Hariom_1775804745248.
+[2026-04-10T07:05:48.528Z] 🚀 Navigated to Booking UI.
+[2026-04-10T07:05:49.881Z] 🚀 UI Validation: Rooms are visible on the page.

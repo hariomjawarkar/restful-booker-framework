@@ -1,0 +1,8 @@
+[2026-04-20T05:54:00.178Z] 🚀 ✅ Created Booking: 1505
+[2026-04-20T05:54:00.204Z] 🚀 💾 Inserted Hariom_1776664439928 into DB
+[2026-04-20T05:54:00.214Z] 🚀 🔎 DB validation passed
+[2026-04-20T05:54:00.713Z] 🚀 🔄 Updated Booking: 1505 (Status: 200)
+[2026-04-20T05:54:01.211Z] 🚀 🗑️ Deleted Booking: 1505 (Status: 201)
+Note: Booking 'Hariom_1776664439928' not immediately visible in public UI (expected behavior on some platforms)
+[2026-04-20T05:54:09.925Z] 🚀 🌐 UI validation for Hariom_1776664439928 completed
+[2026-04-20T05:54:09.937Z] 🚀 🧹 DB Teardown completed: Hariom_1776664439928 removed
