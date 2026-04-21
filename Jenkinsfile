@@ -2,7 +2,8 @@ pipeline {
     agent any
     
     tools {
-        nodejs 'NodeJS'
+        // Updated to match common Jenkins configuration naming or the suggestion 'NodeJs'
+        nodejs 'NodeJs'
     }
 
     environment {
@@ -12,13 +13,14 @@ pipeline {
         DB_USER = 'root'
         DB_PASS = 'hariom@123'
         DB_NAME = 'booking_db'
+        CI = 'true'
     }
 
     stages {
-
         stage('Checkout Code') {
             steps {
-                git branch: 'main', url: 'YOUR_GITHUB_REPO_URL'
+                // Updated with the correct repository URL provided
+                git branch: 'main', url: 'https://github.com/hariomjawarkar/restful-booker-framework.git'
             }
         }
 
@@ -28,7 +30,7 @@ pipeline {
             }
         }
 
-        stage('Install Browsers') {
+        stage('Install Playwright Browsers') {
             steps {
                 bat 'npx playwright install'
             }
@@ -36,13 +38,24 @@ pipeline {
 
         stage('Run Tests') {
             steps {
-                bat 'npx playwright test || exit 0'
+                // Run tests and allow the pipeline to proceed to the post section for reporting
+                bat 'npm run test:dev'
             }
         }
+    }
 
-        stage('Generate Allure Report') {
-            steps {
-                allure includeProperties: false, results: [[path: 'allure-results']]
+    post {
+        always {
+            // Capture Playwright HTML report and other artifacts
+            archiveArtifacts artifacts: 'playwright-report/**, allure-results/**', allowEmptyArchive: true
+            
+            // Generate Allure report if the plugin is installed
+            script {
+                try {
+                    allure includeProperties: false, results: [[path: 'allure-results']]
+                } catch (Exception e) {
+                    echo "Could not generate Allure report: ${e.message}"
+                }
             }
         }
     }
